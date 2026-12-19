@@ -23,6 +23,8 @@ dependencies = [
 dev = [
   "uv>=0.10",
   "ruff>=0.14.14",
+  "matplotlib>3.10.5",
+  "seaborn>=0.13.0",
 ]
 
 [project.urls]
