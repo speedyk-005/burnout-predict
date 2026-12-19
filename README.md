@@ -95,10 +95,10 @@ Input format: one JSON object per student (or a JSON array of them), with all 14
 | `gender` | string | `male`, `female` |
 | `study_hours` | number | |
 | `class_attendance` | number | percentage |
-| `tuition` | number | |
+| `tuition` | string | `Yes`, `No` |
 | `assignment_load` | number | |
 | `sleep_hours` | number | |
-| `physical_exercise` | number | |
+| `physical_exercise` | string | `Yes`, `No` |
 | `social_media_use` | number | |
 | `screen_time` | number | |
 | `family_income_level` | string | `low`, `medium`, `high` |
@@ -123,8 +123,8 @@ curl -X POST https://burnout-predict-1944.onrender.com/predict \
   -H 'Content-Type: application/json' \
   -d '{
         "age": 20, "gender": "male", "study_hours": 8,
-        "class_attendance": 90.0, "tuition": 1500.0, "assignment_load": 9,
-        "sleep_hours": 6.0, "physical_exercise": 4, "social_media_use": 9,
+        "class_attendance": 90.0, "tuition": "Yes", "assignment_load": 9,
+        "sleep_hours": 6.0, "physical_exercise": "Yes", "social_media_use": 9,
         "screen_time": 7.5, "family_income_level": "low",
         "peer_pressure": 3.0, "family_support": 3.0,
         "university_type": "national"
@@ -199,8 +199,8 @@ curl -X POST http://127.0.0.1:8000/predict \
   -H 'Content-Type: application/json' \
   -d '{
         "age": 20, "gender": "male", "study_hours": 8,
-        "class_attendance": 90.0, "tuition": 1500.0, "assignment_load": 9,
-        "sleep_hours": 6.0, "physical_exercise": 4, "social_media_use": 9,
+        "class_attendance": 90.0, "tuition": "Yes", "assignment_load": 9,
+        "sleep_hours": 6.0, "physical_exercise": "Yes", "social_media_use": 9,
         "screen_time": 7.5, "family_income_level": "low",
         "peer_pressure": 3.0, "family_support": 3.0,
         "university_type": "national"

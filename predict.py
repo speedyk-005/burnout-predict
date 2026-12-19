@@ -28,10 +28,10 @@ class StudentFeatures(BaseModel):
     gender: Literal["male", "female"]
     study_hours: float
     class_attendance: float
-    tuition: float
+    tuition: Literal["Yes", "No"]
     assignment_load: float
     sleep_hours: float
-    physical_exercise: float
+    physical_exercise: Literal["Yes", "No"]
     social_media_use: float
     screen_time: float
     family_income_level: Literal["low", "medium", "high"]
