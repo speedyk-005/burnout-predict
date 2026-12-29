@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/speedyk-005/burnout-predict/main/logo.jpeg" alt="Chunklet-py Logo" width="400"/>
+  <img src="https://raw.githubusercontent.com/speedyk-005/burnout-predict/main/logo.jpeg" alt="burnout-predict Logo" width="400"/>
 </p>
 
 <p align="center">
